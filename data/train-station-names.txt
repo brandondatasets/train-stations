@@ -1,0 +1,475 @@
+Estacion Constitucion
+Estacion Retiro Mitre
+Graz Hauptbahnhof
+Innsbruck Hauptbahnhof
+Linz Hauptbahnhof
+Salzburg Hauptbahnhof
+Wien Hauptbahnhof
+Wien Westbahnhof
+Adelaide Parklands Terminal
+Alice Springs Railway Station
+Brisbane Roma Street Station
+Canberra Railway Station
+Darwin Berrimah Passenger Terminal
+Flinders Street Station
+Perth Station
+Southern Cross Station
+Sydney Central Station
+Antwerpen-Centraal
+Brugge
+Bruxelles-Central / Brussel-Centraal
+Bruxelles-Midi / Brussel-Zuid
+Bruxelles-Nord / Brussel-Noord
+Gent-Sint-Pieters
+Liege-Guillemins
+Sofia Central Station
+Central do Brasil
+Estacao da Luz
+Aldershot Station
+Banff Train Station
+Belleville VIA Rail Station
+Brampton Innovation District GO Station
+Brockville VIA Rail Station
+Calgary Tower Rail Terminal
+Charny VIA Rail Station
+Churchill VIA Rail Station
+Cobourg VIA Rail Station
+Cornwall VIA Rail Station
+Dorval VIA Rail Station
+Drummondville VIA Rail Station
+Edmonton VIA Rail Station
+Gare du Palais
+Guelph Central Station
+Halifax Railway Station
+Hamilton GO Centre
+Jasper Train Station
+Kamloops North VIA Rail Station
+Kingston VIA Rail Station
+Kitchener Station
+London VIA Rail Station
+Moncton VIA Rail Station
+Montreal Central Station
+Niagara Falls Station
+Oakville Station
+Oshawa Station
+Ottawa Train Station
+Prince Rupert VIA Rail Station
+Saint-Hyacinthe VIA Rail Station
+Sarnia VIA Rail Station
+Saskatoon VIA Rail Station
+St. Catharines Station
+Stratford VIA Rail Station
+Toronto Union Station
+Truro VIA Rail Station
+Vancouver Pacific Central Station
+Windsor VIA Rail Station
+Winnipeg Union Station
+Basel SBB
+Bern
+Geneve-Cornavin
+Interlaken Ost
+Lausanne
+Lugano
+Luzern
+St. Gallen
+St. Moritz
+Winterthur
+Zermatt
+Zurich Hauptbahnhof
+Estacion Central
+Beijing Chaoyang Railway Station
+Beijing Railway Station
+Beijing South Railway Station
+Beijing West Railway Station
+Changsha South Railway Station
+Chengdu East Railway Station
+Chongqing North Railway Station
+Guangzhou Railway Station
+Guangzhou South Railway Station
+Hangzhou East Railway Station
+Harbin Railway Station
+Kunming South Railway Station
+Nanjing South Railway Station
+Shanghai Hongqiao Railway Station
+Shanghai Railway Station
+Shanghai South Railway Station
+Shenyang North Railway Station
+Shenzhen North Railway Station
+Shenzhen Railway Station
+Tianjin Railway Station
+Wuhan Railway Station
+Xi'an North Railway Station
+Xiamen North Railway Station
+Zhengzhou East Railway Station
+Brno hlavni nadrazi
+Praha hlavni nadrazi
+Aachen Hauptbahnhof
+Augsburg Hauptbahnhof
+Berlin Hauptbahnhof
+Berlin Ostbahnhof
+Berlin Spandau
+Bonn Hauptbahnhof
+Bremen Hauptbahnhof
+Dortmund Hauptbahnhof
+Dresden Hauptbahnhof
+Duisburg Hauptbahnhof
+Dusseldorf Hauptbahnhof
+Erfurt Hauptbahnhof
+Essen Hauptbahnhof
+Frankfurt (Main) Flughafen Fernbahnhof
+Frankfurt (Main) Hauptbahnhof
+Freiburg (Breisgau) Hauptbahnhof
+Gottingen
+Halle (Saale) Hauptbahnhof
+Hamburg Hauptbahnhof
+Hannover Hauptbahnhof
+Karlsruhe Hauptbahnhof
+Kiel Hauptbahnhof
+Koln Hauptbahnhof
+Leipzig Hauptbahnhof
+Magdeburg Hauptbahnhof
+Mannheim Hauptbahnhof
+Munchen Hauptbahnhof
+Munster (Westf) Hauptbahnhof
+Nurnberg Hauptbahnhof
+Regensburg Hauptbahnhof
+Saarbrucken Hauptbahnhof
+Stuttgart Hauptbahnhof
+Wurzburg Hauptbahnhof
+Aarhus Hovedbanegard
+Kobenhavn Hovedbanegard
+Aswan Railway Station
+Luxor Railway Station
+Misr Station
+Ramses Station
+Barcelona Sants
+Bilbao Abando Indalecio Prieto
+Cordoba
+Granada
+Madrid Chamartin-Clara Campoamor
+Madrid Puerta de Atocha
+Malaga Maria Zambrano
+Sevilla Santa Justa
+Valencia Joaquin Sorolla
+Zaragoza-Delicias
+Furi-Labu Railway Station
+Helsinki Central Station
+Tampere
+Turku Central Station
+Aeroport Charles de Gaulle 2 TGV
+Angers Saint-Laud
+Avignon TGV
+Bordeaux Saint-Jean
+Dijon-Ville
+Grenoble
+Le Mans
+Lille Europe
+Lille Flandres
+Lyon Part-Dieu
+Lyon Perrache
+Marne-la-Vallee Chessy
+Marseille Saint-Charles
+Metz-Ville
+Montpellier Saint-Roch
+Mulhouse-Ville
+Nancy-Ville
+Nantes
+Nice-Ville
+Nimes
+Paris Gare Montparnasse
+Paris Gare Saint-Lazare
+Paris Gare d'Austerlitz
+Paris Gare de Lyon
+Paris Gare de l'Est
+Paris Gare du Nord
+Poitiers
+Reims
+Rennes
+Saint-Pierre-des-Corps
+Strasbourg-Ville
+Toulon
+Toulouse Matabiau
+Valence TGV
+Aberdeen
+Ashford International
+Belfast Grand Central
+Birmingham New Street
+Brighton
+Bristol Temple Meads
+Cambridge
+Cardiff Central
+Carlisle
+Coventry
+Crewe
+Doncaster
+Ebbsfleet International
+Edinburgh Waverley
+Exeter St Davids
+Glasgow Central
+Glasgow Queen Street
+Inverness
+Leeds
+Leicester
+Liverpool Lime Street
+London Bridge
+London Charing Cross
+London Euston
+London King's Cross
+London Liverpool Street
+London Marylebone
+London Paddington
+London St Pancras International
+London Victoria
+London Waterloo
+Manchester Piccadilly
+Manchester Victoria
+Newcastle
+Norwich
+Nottingham
+Oxford
+Peterborough
+Plymouth
+Preston
+Reading
+Sheffield
+Southampton Central
+York
+Athens Railway Station
+Thessaloniki New Railway Station
+Hong Kong West Kowloon Station
+Hung Hom Station
+Zagreb Glavni kolodvor
+Budapest-Keleti
+Budapest-Nyugati
+Bandung Station
+Gambir Station
+Halim Whoosh High-Speed Station
+Pasar Senen Station
+Surabaya Gubeng Station
+Yogyakarta Station
+Cork Kent
+Dublin Connolly
+Dublin Heuston
+Galway Ceannt
+Limerick Colbert
+Haifa Center HaShmona
+Jerusalem Yitzhak Navon
+Tel Aviv Savidor Central
+Agra Cantt
+Ahmedabad Junction
+Bhopal Junction
+Chennai Egmore
+Chhatrapati Shivaji Maharaj Terminus
+Ernakulam Junction
+Guwahati
+Hazrat Nizamuddin
+Howrah Junction
+Hyderabad Deccan
+Jaipur Junction
+KSR Bengaluru City Junction
+Kanpur Central
+Lokmanya Tilak Terminus
+Lucknow Charbagh NR
+Mumbai Central
+Nagpur Junction
+New Delhi Railway Station
+Old Delhi Junction
+Patna Junction
+Pune Junction
+Puratchi Thalaivar Dr. M.G. Ramachandran Central
+Sealdah
+Secunderabad Junction
+Thiruvananthapuram Central
+Varanasi Junction
+Yesvantpur Junction
+Bari Centrale
+Bologna Centrale
+Firenze Santa Maria Novella
+Genova Piazza Principe
+Milano Centrale
+Milano Porta Garibaldi
+Napoli Centrale
+Palermo Centrale
+Pisa Centrale
+Roma Termini
+Roma Tiburtina
+Torino Porta Nuova
+Venezia Mestre
+Venezia Santa Lucia
+Verona Porta Nuova
+Hakata Station
+Himeji Station
+Hiroshima Station
+Ikebukuro Station
+Kagoshima-Chuo Station
+Kanazawa Station
+Kumamoto Station
+Kyoto Station
+Morioka Station
+Nagano Station
+Nagoya Station
+Niigata Station
+Okayama Station
+Osaka Station
+Sapporo Station
+Sendai Station
+Shibuya Station
+Shin-Aomori Station
+Shin-Hakodate-Hokuto Station
+Shin-Kobe Station
+Shin-Osaka Station
+Shin-Yokohama Station
+Shinagawa Station
+Shinjuku Station
+Takamatsu Station
+Tokyo Station
+Ueno Station
+Yokohama Station
+Mombasa Terminus
+Nairobi Terminus
+Busan Station
+Daejeon Station
+Dongdaegu Station
+Gangneung Station
+Gwangju Songjeong Station
+Incheon International Airport Terminal 1 Station
+Seoul Station
+Suseo SRT Station
+Yongsan Station
+Luang Prabang Railway Station
+Vientiane Railway Station
+Luxembourg
+Casa-Voyageurs
+Marrakech Railway Station
+Rabat-Agdal
+Tanger-Ville
+Estacion Buenavista
+Estacion Tren Maya Cancun Aeropuerto
+Estacion Tren Maya Merida Teya
+Butterworth Railway Station
+JB Sentral
+KL Sentral
+Amsterdam Centraal
+Den Haag Centraal
+Eindhoven Centraal
+Groningen
+Rotterdam Centraal
+Schiphol Airport
+Utrecht Centraal
+Bergen
+Oslo Sentralstasjon
+Trondheim Sentralstasjon
+Christchurch Railway Station
+Waitemata Station (Britomart)
+Wellington Railway Station
+Corozal Passenger Station
+Machu Picchu (Aguas Calientes) Station
+Poroy Railway Station
+Gdansk Glowny
+Krakow Glowny
+Poznan Glowny
+Warszawa Centralna
+Wroclaw Glowny
+Lisboa Oriente
+Lisboa Santa Apolonia
+Porto Campanha
+Porto Sao Bento
+Bucuresti Nord
+Beograd Centar
+Jeddah Al-Sulaymaniyah Haramain Station
+Madinah Haramain High-Speed Station
+Makkah Haramain High-Speed Station
+Riyadh East Railway Station
+Goteborg Centralstation
+Malmo Centralstation
+Stockholm Centralstation
+Woodlands Train Checkpoint
+Ljubljana
+Bratislava hlavna stanica
+Ayutthaya Railway Station
+Bangkok (Hua Lamphong)
+Chiang Mai Railway Station
+Hat Yai Junction
+Krung Thep Aphiwat Central Terminal
+Ankara Gar
+Eskisehir Gar
+Istanbul Halkali
+Istanbul Sogutlucesme
+Konya Gar
+Banqiao Station
+Hualien Station
+THSR Hsinchu Station
+THSR Taichung Station
+THSR Tainan Station
+THSR Taoyuan Station
+THSR Zuoying Station
+Taipei Main Station
+John Pombe Magufuli Railway Station
+Albany-Rensselaer Station
+Albuquerque Alvarado Transportation Center
+Anaheim Regional Transportation Intermodal Center
+Anchorage Historic Depot
+Ann Arbor Station
+Atlanta Peachtree Station
+Austin Amtrak Station
+BWI Marshall Airport Rail Station
+Baltimore Penn Station
+Boston Back Bay Station
+Boston North Station
+Boston South Station
+Buffalo-Depew Station
+Charlotte Amtrak Station
+Chicago Union Station
+Cincinnati Union Terminal
+Cleveland Lakefront Station
+Denver Union Station
+Detroit Baltimore Street Station
+Eddie Bernice Johnson Union Station
+Emeryville Station
+Fort Worth Central Station
+Grand Central Terminal
+Halawa Skyline Station
+Harrisburg Transportation Center
+Houston Amtrak Station
+Jacksonville Amtrak Station
+Kansas City Union Station
+Los Angeles Union Station
+Louise M. Slaughter Rochester Station
+Maricopa Station
+Metropark Station
+Miami Amtrak Station
+Milwaukee Intermodal Station
+New Haven Union Station
+New Orleans Union Passenger Terminal
+New Rochelle Station
+New York Penn Station
+Newark Penn Station
+Oakland Jack London Square Station
+Omaha Amtrak Station
+Orlando Health/Amtrak Station
+Philadelphia 30th Street Station
+Pittsburgh Union Station
+Portland Union Station
+Providence Station
+Raleigh Union Station
+Richmond Staples Mill Road Station
+Sacramento Valley Station
+Salt Lake City Intermodal Hub
+San Antonio Station
+San Diego Santa Fe Depot
+San Jose Diridon Station
+Savannah Amtrak Station
+Seattle King Street Station
+St. Louis Gateway Transportation Center
+St. Paul Union Depot
+Stamford Transportation Center
+Syracuse Regional Transportation Center
+Tampa Union Station
+Washington Union Station
+Wilmington Joseph R. Biden Jr. Railroad Station
+Da Nang Railway Station
+Hanoi Railway Station
+Saigon Railway Station
+Cape Town Railway Station
+Johannesburg Park Station
+Pretoria Station

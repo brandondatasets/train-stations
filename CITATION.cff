@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: Train Stations Dataset
+message: If you use this dataset, please cite it using the metadata from this file.
+type: dataset
+authors:
+  - family-names: Himpfen
+    given-names: Brandon
+repository-code: https://github.com/brandondatasets/train-stations
+url: https://github.com/brandondatasets/train-stations
+license: MIT
+version: 1.0.0
+date-released: 2026-12-04
+keywords:
+  - train-stations
+  - railways
+  - transit
+  - travel
+  - geospatial-data
+  - open-data

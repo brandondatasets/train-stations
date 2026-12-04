@@ -1,0 +1,11 @@
+{
+  "record_count": 475,
+  "field_count": 7,
+  "country_count": 57,
+  "code_type_counts": {
+    "national": 313,
+    "uic": 128,
+    "iata": 34
+  },
+  "generated_utc": "2026-12-04T19:34:59Z"
+}

@@ -1,0 +1,476 @@
+code,code_type,name,city,country_code,latitude,longitude
+BUE-C,national,Estacion Constitucion,Buenos Aires,AR,-34.6278,-58.3806
+BUE-R,national,Estacion Retiro Mitre,Buenos Aires,AR,-34.5914,-58.3747
+8100173,uic,Graz Hauptbahnhof,Graz,AT,47.0722,15.4167
+8100108,uic,Innsbruck Hauptbahnhof,Innsbruck,AT,47.2633,11.4008
+8100013,uic,Linz Hauptbahnhof,Linz,AT,48.2903,14.2919
+8100002,uic,Salzburg Hauptbahnhof,Salzburg,AT,47.8131,13.0458
+8103000,uic,Wien Hauptbahnhof,Vienna,AT,48.1850,16.3764
+8101003,uic,Wien Westbahnhof,Vienna,AT,48.1967,16.3378
+ADL,national,Adelaide Parklands Terminal,Adelaide,AU,-34.9389,138.5831
+ASP,national,Alice Springs Railway Station,Alice Springs,AU,-23.6914,133.8736
+BNE,national,Brisbane Roma Street Station,Brisbane,AU,-27.4656,153.0189
+CBR,national,Canberra Railway Station,Canberra,AU,-35.3192,149.1411
+DRW,national,Darwin Berrimah Passenger Terminal,Darwin,AU,-12.4331,130.9289
+FLN,national,Flinders Street Station,Melbourne,AU,-37.8183,144.9671
+PER,national,Perth Station,Perth,AU,-31.9522,115.8606
+MEL,national,Southern Cross Station,Melbourne,AU,-37.8184,144.9525
+SYD,national,Sydney Central Station,Sydney,AU,-33.8832,151.2070
+ZWE,iata,Antwerpen-Centraal,Antwerp,BE,51.2172,4.4211
+8891009,uic,Brugge,Bruges,BE,51.1975,3.2167
+8813003,uic,Bruxelles-Central / Brussel-Centraal,Brussels,BE,50.8456,4.3569
+ZYR,iata,Bruxelles-Midi / Brussel-Zuid,Brussels,BE,50.8357,4.3365
+8811007,uic,Bruxelles-Nord / Brussel-Noord,Brussels,BE,50.8597,4.3608
+8892007,uic,Gent-Sint-Pieters,Ghent,BE,51.0358,3.7106
+8841004,uic,Liege-Guillemins,Liege,BE,50.6244,5.5667
+5210010,uic,Sofia Central Station,Sofia,BG,42.7117,23.3211
+RIO-C,national,Central do Brasil,Rio de Janeiro,BR,-22.9039,-43.1914
+SAO-L,national,Estacao da Luz,Sao Paulo,BR,-23.5347,-46.6353
+ALDR,national,Aldershot Station,Burlington,CA,43.3131,-79.8556
+BNFF,national,Banff Train Station,Banff,CA,51.1819,-115.5744
+BLVL,national,Belleville VIA Rail Station,Belleville,CA,44.1792,-77.3747
+BRMP,national,Brampton Innovation District GO Station,Brampton,CA,43.6869,-79.7647
+BRKV,national,Brockville VIA Rail Station,Brockville,CA,44.5931,-75.6914
+CALG,national,Calgary Tower Rail Terminal,Calgary,CA,51.0444,-114.0631
+CHNY,national,Charny VIA Rail Station,Levis,CA,46.7186,-71.2725
+CHUR,national,Churchill VIA Rail Station,Churchill,CA,58.7681,-94.1753
+CBRG,national,Cobourg VIA Rail Station,Cobourg,CA,43.9669,-78.1756
+CRNW,national,Cornwall VIA Rail Station,Cornwall,CA,45.0350,-74.7317
+DORV,national,Dorval VIA Rail Station,Dorval,CA,45.4483,-73.7411
+DRMV,national,Drummondville VIA Rail Station,Drummondville,CA,45.8806,-72.4914
+EDMT,national,Edmonton VIA Rail Station,Edmonton,CA,53.5789,-113.5311
+QBEC,national,Gare du Palais,Quebec City,CA,46.8175,-71.2142
+GLPH,national,Guelph Central Station,Guelph,CA,43.5442,-80.2464
+HLFX,national,Halifax Railway Station,Halifax,CA,44.6406,-63.5681
+XHM,iata,Hamilton GO Centre,Hamilton,CA,43.2533,-79.8692
+JSPR,national,Jasper Train Station,Jasper,CA,52.8767,-118.0803
+KMLP,national,Kamloops North VIA Rail Station,Kamloops,CA,50.7289,-120.3622
+KGST,national,Kingston VIA Rail Station,Kingston,CA,44.2569,-76.5369
+KTCH,national,Kitchener Station,Kitchener,CA,43.4558,-80.4931
+LNDN,national,London VIA Rail Station,London,CA,42.9808,-81.2433
+MCTN,national,Moncton VIA Rail Station,Moncton,CA,46.0853,-64.7828
+MTRL,national,Montreal Central Station,Montreal,CA,45.5000,-73.5667
+NFS,national,Niagara Falls Station,Niagara Falls,CA,43.1092,-79.0636
+OKVL,national,Oakville Station,Oakville,CA,43.4550,-79.6828
+OSHW,national,Oshawa Station,Oshawa,CA,43.8708,-78.8847
+XDS,iata,Ottawa Train Station,Ottawa,CA,45.4164,-75.6517
+PRPT,national,Prince Rupert VIA Rail Station,Prince Rupert,CA,54.3125,-130.3303
+STHY,national,Saint-Hyacinthe VIA Rail Station,Saint-Hyacinthe,CA,45.6267,-72.9553
+SARN,national,Sarnia VIA Rail Station,Sarnia,CA,42.9592,-82.3867
+SASK,national,Saskatoon VIA Rail Station,Saskatoon,CA,52.1069,-106.7336
+SCA,national,St. Catharines Station,St. Catharines,CA,43.1469,-79.2564
+STRF,national,Stratford VIA Rail Station,Stratford,CA,43.3642,-80.9806
+TRTO,national,Toronto Union Station,Toronto,CA,43.6453,-79.3806
+TRUR,national,Truro VIA Rail Station,Truro,CA,45.3636,-63.2811
+VCVR,national,Vancouver Pacific Central Station,Vancouver,CA,49.2736,-123.0978
+WNDS,national,Windsor VIA Rail Station,Windsor,CA,42.3239,-83.0058
+WNPG,national,Winnipeg Union Station,Winnipeg,CA,49.8889,-97.1342
+ZDH,iata,Basel SBB,Basel,CH,47.5474,7.5896
+8507000,uic,Bern,Bern,CH,46.9489,7.4391
+8501008,uic,Geneve-Cornavin,Geneva,CH,46.2102,6.1424
+8507492,uic,Interlaken Ost,Interlaken,CH,46.6906,7.8689
+8501120,uic,Lausanne,Lausanne,CH,46.5167,6.6292
+8505300,uic,Lugano,Lugano,CH,46.0056,8.9469
+8505000,uic,Luzern,Lucerne,CH,47.0502,8.3102
+8506302,uic,St. Gallen,St. Gallen,CH,47.4231,9.3697
+8509253,uic,St. Moritz,St. Moritz,CH,46.4978,9.8461
+8506000,uic,Winterthur,Winterthur,CH,47.5003,8.7239
+8501689,uic,Zermatt,Zermatt,CH,46.0244,7.7481
+8503000,uic,Zurich Hauptbahnhof,Zurich,CH,47.3782,8.5402
+SCL,national,Estacion Central,Santiago,CL,-33.4519,-70.6789
+BOP,national,Beijing Chaoyang Railway Station,Beijing,CN,39.9442,116.5067
+BJP,national,Beijing Railway Station,Beijing,CN,39.9022,116.4272
+VNP,national,Beijing South Railway Station,Beijing,CN,39.8650,116.3786
+BXP,national,Beijing West Railway Station,Beijing,CN,39.8947,116.3214
+CSQ,national,Changsha South Railway Station,Changsha,CN,28.1469,113.0653
+CDW,national,Chengdu East Railway Station,Chengdu,CN,30.6294,104.1414
+CQW,national,Chongqing North Railway Station,Chongqing,CN,29.6089,106.5494
+GZQ,national,Guangzhou Railway Station,Guangzhou,CN,23.1492,113.2578
+IZQ,national,Guangzhou South Railway Station,Guangzhou,CN,22.9889,113.2692
+HGH,national,Hangzhou East Railway Station,Hangzhou,CN,30.2908,120.2128
+HBB,national,Harbin Railway Station,Harbin,CN,45.7603,126.6258
+KMM-CN,national,Kunming South Railway Station,Kunming,CN,24.8658,102.8603
+NKH,national,Nanjing South Railway Station,Nanjing,CN,31.9689,118.7978
+AOH,national,Shanghai Hongqiao Railway Station,Shanghai,CN,31.1942,121.3203
+SHH,national,Shanghai Railway Station,Shanghai,CN,31.2494,121.4558
+SNH,national,Shanghai South Railway Station,Shanghai,CN,31.1544,121.4297
+SYT,national,Shenyang North Railway Station,Shenyang,CN,41.8197,123.4342
+IOQ,national,Shenzhen North Railway Station,Shenzhen,CN,22.6097,114.0292
+SZQ,national,Shenzhen Railway Station,Shenzhen,CN,22.5322,114.1172
+TJP,national,Tianjin Railway Station,Tianjin,CN,39.1356,117.2103
+WHN,national,Wuhan Railway Station,Wuhan,CN,30.6069,114.4244
+XAY,national,Xi'an North Railway Station,Xi'an,CN,34.3767,108.9389
+XMS,national,Xiamen North Railway Station,Xiamen,CN,24.6367,118.0744
+ZZF,national,Zhengzhou East Railway Station,Zhengzhou,CN,34.7592,113.7789
+5433005,uic,Brno hlavni nadrazi,Brno,CZ,49.1906,16.6128
+5457076,uic,Praha hlavni nadrazi,Prague,CZ,50.0831,14.4353
+8000001,uic,Aachen Hauptbahnhof,Aachen,DE,50.7678,6.0914
+8000013,uic,Augsburg Hauptbahnhof,Augsburg,DE,48.3656,10.8856
+8011160,uic,Berlin Hauptbahnhof,Berlin,DE,52.5251,13.3694
+8010255,uic,Berlin Ostbahnhof,Berlin,DE,52.5108,13.4347
+8010404,uic,Berlin Spandau,Berlin,DE,52.5347,13.1975
+BNJ,iata,Bonn Hauptbahnhof,Bonn,DE,50.7319,7.0969
+8000050,uic,Bremen Hauptbahnhof,Bremen,DE,53.0831,8.8136
+8000080,uic,Dortmund Hauptbahnhof,Dortmund,DE,51.5178,7.4592
+8010085,uic,Dresden Hauptbahnhof,Dresden,DE,51.0406,13.7322
+8000086,uic,Duisburg Hauptbahnhof,Duisburg,DE,51.4297,6.7758
+8000085,uic,Dusseldorf Hauptbahnhof,Dusseldorf,DE,51.2200,6.7942
+8010101,uic,Erfurt Hauptbahnhof,Erfurt,DE,50.9725,11.0381
+8000098,uic,Essen Hauptbahnhof,Essen,DE,51.4514,7.0139
+8070003,uic,Frankfurt (Main) Flughafen Fernbahnhof,Frankfurt,DE,50.0531,8.5700
+8000105,uic,Frankfurt (Main) Hauptbahnhof,Frankfurt,DE,50.1072,8.6638
+QFB,iata,Freiburg (Breisgau) Hauptbahnhof,Freiburg,DE,47.9978,7.8414
+ZEU,iata,Gottingen,Gottingen,DE,51.5367,9.9267
+8010159,uic,Halle (Saale) Hauptbahnhof,Halle,DE,51.4775,11.9872
+ZMB,iata,Hamburg Hauptbahnhof,Hamburg,DE,53.5528,10.0067
+ZVR,iata,Hannover Hauptbahnhof,Hanover,DE,52.3767,9.7417
+8000191,uic,Karlsruhe Hauptbahnhof,Karlsruhe,DE,48.9936,8.4008
+8000207,uic,Kiel Hauptbahnhof,Kiel,DE,54.3150,10.1319
+QKL,iata,Koln Hauptbahnhof,Cologne,DE,50.9431,6.9589
+8010205,uic,Leipzig Hauptbahnhof,Leipzig,DE,51.3453,12.3822
+8010224,uic,Magdeburg Hauptbahnhof,Magdeburg,DE,52.1306,11.6267
+8000244,uic,Mannheim Hauptbahnhof,Mannheim,DE,49.4797,8.4692
+ZMU,iata,Munchen Hauptbahnhof,Munich,DE,48.1403,11.5600
+8000260,uic,Munster (Westf) Hauptbahnhof,Munster,DE,51.9567,7.6358
+ZAQ,iata,Nurnberg Hauptbahnhof,Nuremberg,DE,49.4456,11.0822
+8000309,uic,Regensburg Hauptbahnhof,Regensburg,DE,49.0117,12.0994
+QFZ,iata,Saarbrucken Hauptbahnhof,Saarbrucken,DE,49.2411,6.9911
+ZWS,iata,Stuttgart Hauptbahnhof,Stuttgart,DE,48.7840,9.1816
+QWU,iata,Wurzburg Hauptbahnhof,Wurzburg,DE,49.8019,9.9358
+8600053,uic,Aarhus Hovedbanegard,Aarhus,DK,56.1497,10.2044
+8600626,uic,Kobenhavn Hovedbanegard,Copenhagen,DK,55.6728,12.5647
+ASW,national,Aswan Railway Station,Aswan,EG,24.0989,32.9006
+LXR,national,Luxor Railway Station,Luxor,EG,25.6967,32.6439
+ALY,national,Misr Station,Alexandria,EG,31.1928,29.9056
+CAI,national,Ramses Station,Cairo,EG,30.0636,31.2472
+7171801,uic,Barcelona Sants,Barcelona,ES,41.3792,2.1403
+7113200,uic,Bilbao Abando Indalecio Prieto,Bilbao,ES,43.2603,-2.9278
+7150500,uic,Cordoba,Cordoba,ES,37.8886,-4.7897
+7105000,uic,Granada,Granada,ES,37.1842,-3.6092
+7117000,uic,Madrid Chamartin-Clara Campoamor,Madrid,ES,40.4722,-3.6825
+7160000,uic,Madrid Puerta de Atocha,Madrid,ES,40.4067,-3.6908
+7154413,uic,Malaga Maria Zambrano,Malaga,ES,36.7117,-4.4317
+7151003,uic,Sevilla Santa Justa,Seville,ES,37.3919,-5.9756
+7165000,uic,Valencia Joaquin Sorolla,Valencia,ES,39.4606,-0.3817
+7170400,uic,Zaragoza-Delicias,Zaragoza,ES,41.6586,-0.9114
+ADD,national,Furi-Labu Railway Station,Addis Ababa,ET,8.9325,38.6869
+1000001,uic,Helsinki Central Station,Helsinki,FI,60.1719,24.9414
+1000160,uic,Tampere,Tampere,FI,61.4986,23.7739
+1000130,uic,Turku Central Station,Turku,FI,60.4539,22.2536
+8727149,uic,Aeroport Charles de Gaulle 2 TGV,Roissy-en-France,FR,49.0047,2.5711
+QXG,iata,Angers Saint-Laud,Angers,FR,47.4647,-0.5569
+XAV,iata,Avignon TGV,Avignon,FR,43.9219,4.7861
+8758100,uic,Bordeaux Saint-Jean,Bordeaux,FR,44.8258,-0.5567
+8771304,uic,Dijon-Ville,Dijon,FR,47.3233,5.0272
+8774700,uic,Grenoble,Grenoble,FR,45.1914,5.7144
+ZLN,iata,Le Mans,Le Mans,FR,47.9956,0.1925
+8722326,uic,Lille Europe,Lille,FR,50.6394,3.0756
+XFA,iata,Lille Flandres,Lille,FR,50.6364,3.0697
+XYD,iata,Lyon Part-Dieu,Lyon,FR,45.7606,4.8594
+8772202,uic,Lyon Perrache,Lyon,FR,45.7486,4.8258
+8711184,uic,Marne-la-Vallee Chessy,Chessy,FR,48.8697,2.7828
+8775100,uic,Marseille Saint-Charles,Marseille,FR,43.3028,5.3806
+XZI,iata,Metz-Ville,Metz,FR,49.1094,6.1767
+8777300,uic,Montpellier Saint-Roch,Montpellier,FR,43.6047,3.8806
+8718206,uic,Mulhouse-Ville,Mulhouse,FR,47.7422,7.3431
+8714100,uic,Nancy-Ville,Nancy,FR,48.6897,6.1744
+QJZ,iata,Nantes,Nantes,FR,47.2172,-1.5419
+8775605,uic,Nice-Ville,Nice,FR,43.7044,7.2619
+ZYN,iata,Nimes,Nimes,FR,43.8322,4.3658
+8739100,uic,Paris Gare Montparnasse,Paris,FR,48.8414,2.3200
+8738400,uic,Paris Gare Saint-Lazare,Paris,FR,48.8764,2.3253
+8754700,uic,Paris Gare d'Austerlitz,Paris,FR,48.8422,2.3647
+8768600,uic,Paris Gare de Lyon,Paris,FR,48.8448,2.3735
+8711300,uic,Paris Gare de l'Est,Paris,FR,48.8767,2.3592
+XPG,iata,Paris Gare du Nord,Paris,FR,48.8809,2.3553
+XOP,iata,Poitiers,Poitiers,FR,46.5822,0.3331
+XIZ,iata,Reims,Reims,FR,49.2589,4.0242
+8747100,uic,Rennes,Rennes,FR,48.1036,-1.6722
+XSH,iata,Saint-Pierre-des-Corps,Tours,FR,47.3861,0.7236
+XWG,iata,Strasbourg-Ville,Strasbourg,FR,48.5850,7.7347
+XZV,iata,Toulon,Toulon,FR,43.1283,5.9294
+8761100,uic,Toulouse Matabiau,Toulouse,FR,43.6111,1.4536
+XHK,iata,Valence TGV,Alixan,FR,44.9919,4.9786
+ABD,national,Aberdeen,Aberdeen,GB,57.1431,-2.0989
+AFK,national,Ashford International,Ashford,GB,51.1433,0.8756
+BFR,national,Belfast Grand Central,Belfast,GB,54.5944,-5.9389
+BHM,national,Birmingham New Street,Birmingham,GB,52.4778,-1.8989
+BTN,national,Brighton,Brighton,GB,50.8289,-0.1411
+BRI,national,Bristol Temple Meads,Bristol,GB,51.4491,-2.5811
+CBG,national,Cambridge,Cambridge,GB,52.1944,0.1372
+CDF,national,Cardiff Central,Cardiff,GB,51.4756,-3.1789
+CAR,national,Carlisle,Carlisle,GB,54.8908,-2.9328
+COV,national,Coventry,Coventry,GB,52.4008,-1.5136
+CRE,national,Crewe,Crewe,GB,53.0894,-2.4336
+DON,national,Doncaster,Doncaster,GB,53.5225,-1.1394
+EBD,national,Ebbsfleet International,Ebbsfleet,GB,51.4431,0.3211
+EDB,national,Edinburgh Waverley,Edinburgh,GB,55.9520,-3.1899
+EXD,national,Exeter St Davids,Exeter,GB,50.7292,-3.5436
+GLC,national,Glasgow Central,Glasgow,GB,55.8591,-4.2581
+GLQ,national,Glasgow Queen Street,Glasgow,GB,55.8623,-4.2511
+INV,national,Inverness,Inverness,GB,57.4806,-4.2231
+LDS,national,Leeds,Leeds,GB,53.7950,-1.5475
+LEI,national,Leicester,Leicester,GB,52.6311,-1.1253
+LIV,national,Liverpool Lime Street,Liverpool,GB,53.4072,-2.9772
+LBG,national,London Bridge,London,GB,51.5052,-0.0864
+CHX,national,London Charing Cross,London,GB,51.5080,-0.1247
+EUS,national,London Euston,London,GB,51.5282,-0.1337
+KGX,national,London King's Cross,London,GB,51.5308,-0.1238
+LST,national,London Liverpool Street,London,GB,51.5178,-0.0823
+MYB,national,London Marylebone,London,GB,51.5225,-0.1631
+PAD,national,London Paddington,London,GB,51.5154,-0.1755
+STP,national,London St Pancras International,London,GB,51.5314,-0.1261
+VIC,national,London Victoria,London,GB,51.4952,-0.1441
+WAT,national,London Waterloo,London,GB,51.5031,-0.1132
+MAN,national,Manchester Piccadilly,Manchester,GB,53.4774,-2.2309
+MCV,national,Manchester Victoria,Manchester,GB,53.4875,-2.2422
+NCL,national,Newcastle,Newcastle upon Tyne,GB,54.9686,-1.6172
+NRW,national,Norwich,Norwich,GB,52.6269,1.3067
+NOT,national,Nottingham,Nottingham,GB,52.9472,-1.1467
+OXF,national,Oxford,Oxford,GB,51.7536,-1.2700
+PBO,national,Peterborough,Peterborough,GB,52.5747,-0.2500
+PLY,national,Plymouth,Plymouth,GB,50.3775,-4.1436
+PRE,national,Preston,Preston,GB,53.7556,-2.7072
+RDG,national,Reading,Reading,GB,51.4586,-0.9719
+SHF,national,Sheffield,Sheffield,GB,53.3781,-1.4622
+SOU,national,Southampton Central,Southampton,GB,50.9078,-1.4139
+YRK,national,York,York,GB,53.9580,-1.0932
+7300106,uic,Athens Railway Station,Athens,GR,37.9922,23.7206
+7300501,uic,Thessaloniki New Railway Station,Thessaloniki,GR,40.6444,22.9292
+WEK,national,Hong Kong West Kowloon Station,Hong Kong,HK,22.3036,114.1650
+HUH,national,Hung Hom Station,Hong Kong,HK,22.3028,114.1817
+7800010,uic,Zagreb Glavni kolodvor,Zagreb,HR,45.8047,15.9789
+5510017,uic,Budapest-Keleti,Budapest,HU,47.5003,19.0839
+5510025,uic,Budapest-Nyugati,Budapest,HU,47.5106,19.0575
+BDG,national,Bandung Station,Bandung,ID,-6.9125,107.6025
+GMR,national,Gambir Station,Jakarta,ID,-6.1767,106.8306
+HLM,national,Halim Whoosh High-Speed Station,Jakarta,ID,-6.2458,106.8858
+PSE,national,Pasar Senen Station,Jakarta,ID,-6.1742,106.8444
+SGU,national,Surabaya Gubeng Station,Surabaya,ID,-7.2653,112.7519
+YK,national,Yogyakarta Station,Yogyakarta,ID,-7.7892,110.3636
+CORK,national,Cork Kent,Cork,IE,51.9019,-8.4583
+DUBC,national,Dublin Connolly,Dublin,IE,53.3514,-6.2497
+DUBH,national,Dublin Heuston,Dublin,IE,53.3464,-6.2942
+GALW,national,Galway Ceannt,Galway,IE,53.2736,-9.0469
+LMRK,national,Limerick Colbert,Limerick,IE,52.6589,-8.6239
+HFA,national,Haifa Center HaShmona,Haifa,IL,32.8222,34.9969
+JRS,national,Jerusalem Yitzhak Navon,Jerusalem,IL,31.7886,35.2031
+TLV,national,Tel Aviv Savidor Central,Tel Aviv,IL,32.0836,34.7983
+AGC,national,Agra Cantt,Agra,IN,27.1578,77.9897
+ADI,national,Ahmedabad Junction,Ahmedabad,IN,23.0264,72.6011
+BPL,national,Bhopal Junction,Bhopal,IN,23.2683,77.4136
+MS,national,Chennai Egmore,Chennai,IN,13.0781,80.2614
+CSMT,national,Chhatrapati Shivaji Maharaj Terminus,Mumbai,IN,18.9400,72.8353
+ERS,national,Ernakulam Junction,Kochi,IN,9.9689,76.2908
+GHY,national,Guwahati,Guwahati,IN,26.1819,91.7511
+NZM,national,Hazrat Nizamuddin,New Delhi,IN,28.5881,77.2536
+HWH,national,Howrah Junction,Howrah,IN,22.5839,88.3428
+HYB,national,Hyderabad Deccan,Hyderabad,IN,17.3925,78.4675
+JP,national,Jaipur Junction,Jaipur,IN,26.9197,75.7878
+SBC,national,KSR Bengaluru City Junction,Bengaluru,IN,12.9781,77.5694
+CNB,national,Kanpur Central,Kanpur,IN,26.4542,80.3511
+LTT,national,Lokmanya Tilak Terminus,Mumbai,IN,19.0697,72.8919
+LKO,national,Lucknow Charbagh NR,Lucknow,IN,26.8317,80.9194
+MMCT,national,Mumbai Central,Mumbai,IN,18.9697,72.8194
+NGP,national,Nagpur Junction,Nagpur,IN,21.1522,79.0886
+NDLS,national,New Delhi Railway Station,New Delhi,IN,28.6428,77.2194
+DLI,national,Old Delhi Junction,Delhi,IN,28.6611,77.2278
+PNBE,national,Patna Junction,Patna,IN,25.6033,85.1372
+PUNE,national,Pune Junction,Pune,IN,18.5289,73.8744
+MAS,national,Puratchi Thalaivar Dr. M.G. Ramachandran Central,Chennai,IN,13.0825,80.2750
+SDAH,national,Sealdah,Kolkata,IN,22.5675,88.3706
+SC,national,Secunderabad Junction,Secunderabad,IN,17.4344,78.5014
+TVC,national,Thiruvananthapuram Central,Thiruvananthapuram,IN,8.4872,76.9522
+BSB,national,Varanasi Junction,Varanasi,IN,25.3272,82.9869
+YPR,national,Yesvantpur Junction,Bengaluru,IN,13.0233,77.5503
+8311145,uic,Bari Centrale,Bari,IT,41.1183,16.8700
+8305043,uic,Bologna Centrale,Bologna,IT,44.5058,11.3417
+8306421,uic,Firenze Santa Maria Novella,Florence,IT,43.7764,11.2478
+8304700,uic,Genova Piazza Principe,Genoa,IT,44.4172,8.9214
+8301700,uic,Milano Centrale,Milan,IT,45.4859,9.2040
+8301645,uic,Milano Porta Garibaldi,Milan,IT,45.4847,9.1878
+8309218,uic,Napoli Centrale,Naples,IT,40.8528,14.2725
+8312002,uic,Palermo Centrale,Palermo,IT,38.1094,13.3669
+8306500,uic,Pisa Centrale,Pisa,IT,43.7086,10.3986
+8308409,uic,Roma Termini,Rome,IT,41.9009,12.5020
+8308217,uic,Roma Tiburtina,Rome,IT,41.9103,12.5308
+8300219,uic,Torino Porta Nuova,Turin,IT,45.0622,7.6783
+8302589,uic,Venezia Mestre,Venice,IT,45.4825,12.2319
+8302593,uic,Venezia Santa Lucia,Venice,IT,45.4411,12.3211
+8302430,uic,Verona Porta Nuova,Verona,IT,45.4289,10.9825
+HKT,national,Hakata Station,Fukuoka,JP,33.5897,130.4207
+HIM,national,Himeji Station,Himeji,JP,34.8272,134.6908
+HRS,national,Hiroshima Station,Hiroshima,JP,34.3975,132.4753
+IKB,national,Ikebukuro Station,Tokyo,JP,35.7295,139.7109
+KGC,national,Kagoshima-Chuo Station,Kagoshima,JP,31.5839,130.5414
+KNZ,national,Kanazawa Station,Kanazawa,JP,36.5781,136.6478
+KMM,national,Kumamoto Station,Kumamoto,JP,32.7900,130.6889
+KYO,national,Kyoto Station,Kyoto,JP,34.9858,135.7588
+MRK,national,Morioka Station,Morioka,JP,39.7014,141.1361
+NGN,national,Nagano Station,Nagano,JP,36.6431,138.1886
+NGO,national,Nagoya Station,Nagoya,JP,35.1709,136.8815
+NIG,national,Niigata Station,Niigata,JP,37.9122,139.0617
+OKY,national,Okayama Station,Okayama,JP,34.6664,133.9181
+OSA,national,Osaka Station,Osaka,JP,34.7025,135.4960
+SPK,national,Sapporo Station,Sapporo,JP,43.0686,141.3508
+SDJ,national,Sendai Station,Sendai,JP,38.2601,140.8824
+SHB,national,Shibuya Station,Tokyo,JP,35.6580,139.7016
+SHM,national,Shin-Aomori Station,Aomori,JP,40.8275,140.6933
+SHK,national,Shin-Hakodate-Hokuto Station,Hokuto,JP,41.9047,140.6483
+SKB,national,Shin-Kobe Station,Kobe,JP,34.7064,135.1956
+SOS,national,Shin-Osaka Station,Osaka,JP,34.7335,135.5003
+SYK,national,Shin-Yokohama Station,Yokohama,JP,35.5075,139.6176
+SHG,national,Shinagawa Station,Tokyo,JP,35.6285,139.7388
+SHJ,national,Shinjuku Station,Tokyo,JP,35.6896,139.7006
+TKM,national,Takamatsu Station,Takamatsu,JP,34.3508,134.0467
+TYO,national,Tokyo Station,Tokyo,JP,35.6812,139.7671
+UEN,national,Ueno Station,Tokyo,JP,35.7141,139.7774
+YOK,national,Yokohama Station,Yokohama,JP,35.4658,139.6223
+MBA,national,Mombasa Terminus,Mombasa,KE,-4.0044,39.5664
+NBO,national,Nairobi Terminus,Nairobi,KE,-1.3619,36.9114
+PUS,national,Busan Station,Busan,KR,35.1152,129.0422
+DJN,national,Daejeon Station,Daejeon,KR,36.3325,127.4342
+DDG,national,Dongdaegu Station,Daegu,KR,35.8797,128.6286
+GNN,national,Gangneung Station,Gangneung,KR,37.7639,128.8994
+GWJ,national,Gwangju Songjeong Station,Gwangju,KR,35.1375,126.7911
+ICN-R,national,Incheon International Airport Terminal 1 Station,Incheon,KR,37.4475,126.4525
+SEL,national,Seoul Station,Seoul,KR,37.5547,126.9707
+SSO,national,Suseo SRT Station,Seoul,KR,37.4875,127.1014
+YGS,national,Yongsan Station,Seoul,KR,37.5297,126.9647
+LPQ,national,Luang Prabang Railway Station,Luang Prabang,LA,19.8692,102.1869
+VTE,national,Vientiane Railway Station,Vientiane,LA,18.0211,102.6836
+8200100,uic,Luxembourg,Luxembourg,LU,49.5997,6.1342
+CMN,national,Casa-Voyageurs,Casablanca,MA,33.5900,-7.5900
+RAK,national,Marrakech Railway Station,Marrakech,MA,31.6306,-8.0175
+RBA,national,Rabat-Agdal,Rabat,MA,34.0014,-6.8556
+TNG,national,Tanger-Ville,Tangier,MA,35.7717,-5.7861
+MEX-B,national,Estacion Buenavista,Mexico City,MX,19.4467,-99.1525
+CUN-T,national,Estacion Tren Maya Cancun Aeropuerto,Cancun,MX,21.0339,-86.8542
+MID-T,national,Estacion Tren Maya Merida Teya,Merida,MX,20.9419,-89.5469
+BTW,national,Butterworth Railway Station,Butterworth,MY,5.3944,100.3653
+JBS,national,JB Sentral,Johor Bahru,MY,1.4631,103.7647
+KLS,national,KL Sentral,Kuala Lumpur,MY,3.1342,101.6861
+8400058,uic,Amsterdam Centraal,Amsterdam,NL,52.3791,4.9003
+8400282,uic,Den Haag Centraal,The Hague,NL,52.0811,4.3242
+8400206,uic,Eindhoven Centraal,Eindhoven,NL,51.4433,5.4797
+8400285,uic,Groningen,Groningen,NL,53.2106,6.5647
+8400530,uic,Rotterdam Centraal,Rotterdam,NL,51.9244,4.4692
+8400561,uic,Schiphol Airport,Haarlemmermeer,NL,52.3094,4.7619
+8400621,uic,Utrecht Centraal,Utrecht,NL,52.0894,5.1100
+7600500,uic,Bergen,Bergen,NO,60.3903,5.3333
+7600100,uic,Oslo Sentralstasjon,Oslo,NO,59.9111,10.7525
+7600600,uic,Trondheim Sentralstasjon,Trondheim,NO,63.4364,10.3992
+CHC,national,Christchurch Railway Station,Christchurch,NZ,-43.5414,172.6056
+AKL,national,Waitemata Station (Britomart),Auckland,NZ,-36.8442,174.7681
+WLG,national,Wellington Railway Station,Wellington,NZ,-41.2792,174.7803
+PTY-C,national,Corozal Passenger Station,Panama City,PA,8.9936,-79.5736
+MAPI,national,Machu Picchu (Aguas Calientes) Station,Aguas Calientes,PE,-13.1547,-72.5253
+CUZ-P,national,Poroy Railway Station,Cusco,PE,-13.4956,-72.0439
+5100009,uic,Gdansk Glowny,Gdansk,PL,54.3561,18.6442
+5100028,uic,Krakow Glowny,Krakow,PL,50.0683,19.9475
+5100053,uic,Poznan Glowny,Poznan,PL,52.4022,16.9119
+5100065,uic,Warszawa Centralna,Warsaw,PL,52.2289,21.0031
+5100069,uic,Wroclaw Glowny,Wroclaw,PL,51.0989,17.0367
+9430007,uic,Lisboa Oriente,Lisbon,PT,38.7678,-9.0992
+9431039,uic,Lisboa Santa Apolonia,Lisbon,PT,38.7139,-9.1222
+9402006,uic,Porto Campanha,Porto,PT,41.1489,-8.5856
+9401008,uic,Porto Sao Bento,Porto,PT,41.1456,-8.6103
+5310017,uic,Bucuresti Nord,Bucharest,RO,44.4464,26.0744
+7216050,uic,Beograd Centar,Belgrade,RS,44.7936,20.4539
+JED,national,Jeddah Al-Sulaymaniyah Haramain Station,Jeddah,SA,21.5311,39.2175
+MED,national,Madinah Haramain High-Speed Station,Medina,SA,24.4675,39.7114
+MAK,national,Makkah Haramain High-Speed Station,Mecca,SA,21.4239,39.7917
+RUH,national,Riyadh East Railway Station,Riyadh,SA,24.6514,46.7436
+7400002,uic,Goteborg Centralstation,Gothenburg,SE,57.7089,11.9733
+7400003,uic,Malmo Centralstation,Malmo,SE,55.6092,13.0003
+7400001,uic,Stockholm Centralstation,Stockholm,SE,59.3300,18.0581
+WLD,national,Woodlands Train Checkpoint,Singapore,SG,1.4439,103.7689
+7900003,uic,Ljubljana,Ljubljana,SI,46.0583,14.5106
+5613206,uic,Bratislava hlavna stanica,Bratislava,SK,48.1586,17.1061
+AYT,national,Ayutthaya Railway Station,Ayutthaya,TH,14.3578,100.5831
+HLP,national,Bangkok (Hua Lamphong),Bangkok,TH,13.7392,100.5167
+CNX,national,Chiang Mai Railway Station,Chiang Mai,TH,18.7836,99.0172
+HDY,national,Hat Yai Junction,Hat Yai,TH,7.0044,100.4683
+KTA,national,Krung Thep Aphiwat Central Terminal,Bangkok,TH,13.8039,100.5403
+ANK,national,Ankara Gar,Ankara,TR,39.9364,32.8439
+ESK,national,Eskisehir Gar,Eskisehir,TR,39.7803,30.5089
+IST-H,national,Istanbul Halkali,Istanbul,TR,41.0289,28.7656
+IST-S,national,Istanbul Sogutlucesme,Istanbul,TR,40.9908,29.0375
+KON,national,Konya Gar,Konya,TR,37.8683,32.4767
+BQC,national,Banqiao Station,New Taipei,TW,25.0142,121.4636
+HUN,national,Hualien Station,Hualien,TW,23.9928,121.6014
+HSZ,national,THSR Hsinchu Station,Zhubei,TW,24.8083,121.0403
+TXG,national,THSR Taichung Station,Taichung,TW,24.1119,120.6158
+TNN,national,THSR Tainan Station,Tainan,TW,22.9247,120.2858
+TYN,national,THSR Taoyuan Station,Taoyuan,TW,25.0128,121.2147
+ZUY,national,THSR Zuoying Station,Kaohsiung,TW,22.6875,120.3075
+TPE,national,Taipei Main Station,Taipei,TW,25.0478,121.5170
+DAR,national,John Pombe Magufuli Railway Station,Dar es Salaam,TZ,-6.8203,39.2869
+ALB,national,Albany-Rensselaer Station,Rensselaer,US,42.6411,-73.7411
+ABQ,national,Albuquerque Alvarado Transportation Center,Albuquerque,US,35.0825,-106.6481
+ANA,national,Anaheim Regional Transportation Intermodal Center,Anaheim,US,33.8033,-117.8775
+ANC,national,Anchorage Historic Depot,Anchorage,US,61.2219,-149.8872
+ARB,national,Ann Arbor Station,Ann Arbor,US,42.2878,-83.7431
+ATL,national,Atlanta Peachtree Station,Atlanta,US,33.7994,-84.3925
+AUS,national,Austin Amtrak Station,Austin,US,30.2694,-97.7569
+BWI,national,BWI Marshall Airport Rail Station,Linthicum,US,39.1925,-76.6944
+BAL,national,Baltimore Penn Station,Baltimore,US,39.3074,-76.6157
+BBY,national,Boston Back Bay Station,Boston,US,42.3475,-71.0750
+BON,national,Boston North Station,Boston,US,42.3661,-71.0622
+BOS,national,Boston South Station,Boston,US,42.3519,-71.0552
+BUF,national,Buffalo-Depew Station,Depew,US,42.9075,-78.7272
+CLT,national,Charlotte Amtrak Station,Charlotte,US,35.2414,-80.8225
+CHI,national,Chicago Union Station,Chicago,US,41.8787,-87.6403
+CIN,national,Cincinnati Union Terminal,Cincinnati,US,39.1097,-84.5378
+CLE,national,Cleveland Lakefront Station,Cleveland,US,41.5064,-81.6969
+DEN,national,Denver Union Station,Denver,US,39.7527,-105.0002
+DET,national,Detroit Baltimore Street Station,Detroit,US,42.3681,-83.0722
+DAL,national,Eddie Bernice Johnson Union Station,Dallas,US,32.7758,-96.8075
+EMY,national,Emeryville Station,Emeryville,US,37.8406,-122.2917
+FTW,national,Fort Worth Central Station,Fort Worth,US,32.7486,-97.3264
+GCT,national,Grand Central Terminal,New York,US,40.7527,-73.9772
+HNL,national,Halawa Skyline Station,Honolulu,US,21.3736,-157.9289
+HAR,national,Harrisburg Transportation Center,Harrisburg,US,40.2622,-76.8778
+HOS,national,Houston Amtrak Station,Houston,US,29.7675,-95.3675
+JAX,national,Jacksonville Amtrak Station,Jacksonville,US,30.3653,-81.7242
+KCY,national,Kansas City Union Station,Kansas City,US,39.0847,-94.5856
+LAX,national,Los Angeles Union Station,Los Angeles,US,34.0561,-118.2365
+ROC,national,Louise M. Slaughter Rochester Station,Rochester,US,43.1636,-77.6083
+PHX,national,Maricopa Station,Maricopa,US,33.0564,-112.0475
+ZME,iata,Metropark Station,Iselin,US,40.5683,-74.3294
+MIA,national,Miami Amtrak Station,Miami,US,25.8492,-80.2581
+MKE,national,Milwaukee Intermodal Station,Milwaukee,US,43.0347,-87.9172
+NHV,national,New Haven Union Station,New Haven,US,41.2975,-72.9267
+NOL,national,New Orleans Union Passenger Terminal,New Orleans,US,29.9461,-90.0783
+ZTF,iata,New Rochelle Station,New Rochelle,US,40.9114,-73.7844
+NYP,national,New York Penn Station,New York,US,40.7506,-73.9935
+NWK,national,Newark Penn Station,Newark,US,40.7347,-74.1642
+OKJ,national,Oakland Jack London Square Station,Oakland,US,37.7936,-122.2714
+OMA,national,Omaha Amtrak Station,Omaha,US,41.2506,-95.9281
+ORL,national,Orlando Health/Amtrak Station,Orlando,US,28.5256,-81.3814
+ZFV,iata,Philadelphia 30th Street Station,Philadelphia,US,39.9557,-75.1820
+PGH,national,Pittsburgh Union Station,Pittsburgh,US,40.4447,-79.9914
+PDX,national,Portland Union Station,Portland,US,45.5289,-122.6767
+PVD,national,Providence Station,Providence,US,41.8292,-71.4136
+RGH,national,Raleigh Union Station,Raleigh,US,35.7781,-78.6458
+RVR,national,Richmond Staples Mill Road Station,Richmond,US,37.6172,-77.4981
+SAC,national,Sacramento Valley Station,Sacramento,US,38.5842,-121.5006
+SLC,national,Salt Lake City Intermodal Hub,Salt Lake City,US,40.7619,-111.9089
+SAS,national,San Antonio Station,San Antonio,US,29.4192,-98.4781
+SAN,national,San Diego Santa Fe Depot,San Diego,US,32.7169,-117.1694
+SJC,national,San Jose Diridon Station,San Jose,US,37.3297,-121.9022
+SAV,national,Savannah Amtrak Station,Savannah,US,32.0836,-81.1486
+SEA,national,Seattle King Street Station,Seattle,US,47.5984,-122.3299
+STL,national,St. Louis Gateway Transportation Center,St. Louis,US,38.6244,-90.2036
+MSP,national,St. Paul Union Depot,Saint Paul,US,44.9472,-93.0858
+STM,national,Stamford Transportation Center,Stamford,US,41.0469,-73.5419
+SYR,national,Syracuse Regional Transportation Center,Syracuse,US,43.0772,-76.1694
+TPA,national,Tampa Union Station,Tampa,US,27.9528,-82.4508
+WAS,national,Washington Union Station,Washington,US,38.8977,-77.0063
+WIL,national,Wilmington Joseph R. Biden Jr. Railroad Station,Wilmington,US,39.7372,-75.5511
+DNA,national,Da Nang Railway Station,Da Nang,VN,16.0719,108.2131
+HNO,national,Hanoi Railway Station,Hanoi,VN,21.0244,105.8411
+SGO,national,Saigon Railway Station,Ho Chi Minh City,VN,10.7825,106.6769
+CPT,national,Cape Town Railway Station,Cape Town,ZA,-33.9222,18.4264
+JNB,national,Johannesburg Park Station,Johannesburg,ZA,-26.1975,28.0419
+PRY,national,Pretoria Station,Pretoria,ZA,-25.7586,28.1892

@@ -1,0 +1,31 @@
+{
+  "title": "Train Stations Dataset",
+  "upload_type": "dataset",
+  "description": "A cleaned and structured open dataset of major passenger train stations worldwide with station codes, code categories, names, municipalities, country codes, and geographic coordinates. Includes CSV, JSON, TXT, and DAT exports, JSON Schema documentation, validation scripts, and citation metadata.",
+  "creators": [
+    {
+      "name": "Himpfen, Brandon",
+      "affiliation": "Brandon Himpfen Media"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "train stations",
+    "railways",
+    "rail",
+    "transit",
+    "travel",
+    "geospatial data",
+    "open data"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/brandondatasets/train-stations",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng"
+}
